@@ -8,6 +8,19 @@
   <title>Services | Garden of Languages and Services</title>
   <meta name="description" content="Découvrez les services de GOLS : cours de langues, formations techniques, traduction de documents et accompagnement linguistique.">
   <meta name="theme-color" content="#01696f">
+  <link rel="canonical" href="https://gols1.com/services.html">
+  <link rel="alternate" hreflang="fr" href="https://gols1.com/services.html">
+  <link rel="alternate" hreflang="en" href="https://gols1.com/en/services.html">
+  <link rel="alternate" hreflang="ht" href="https://gols1.com/ht/services.html">
+  <link rel="alternate" hreflang="x-default" href="https://gols1.com/services.html">
+  <meta property="og:site_name" content="Garden of Languages and Services">
+  <meta property="og:url" content="https://gols1.com/services.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Services | Garden of Languages and Services">
+  <meta property="og:description" content="Découvrez les services de GOLS : cours de langues, formations techniques, traduction de documents et accompagnement linguistique.">
+  <meta property="og:image" content="https://gols1.com/logo.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <script>try{var t=localStorage.getItem("gols-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
 
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&f[]=boska@400,700,900&display=swap" rel="stylesheet">
@@ -22,16 +35,16 @@
   <header class="site-header">
     <div class="container nav-container">
       <a href="index.html" class="logo" aria-label="Accueil Garden of Languages and Services">
-        <img src="logo.jpg" alt="Logo de Garden of Languages and Services" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+        <img src="logo.jpg" alt="Logo de Garden of Languages and Services" class="logo-img" width="42" height="42">
         <span class="logo-text">GOLS</span>
       </a>
 
-      <nav class="nav-links" aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="about.html">À propos</a>
+      <nav class="nav-links" id="site-nav" aria-label="Navigation principale">
         <a href="services.html" class="active" aria-current="page">Services</a>
-        <a href="courses.html">Cours</a>
         <a href="translation.html">Traduction</a>
+        <a href="courses.html">Cours</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
       </nav>
 
       <div class="nav-actions">
@@ -39,32 +52,17 @@
           <a href="services.html" lang="fr" aria-current="page">FR</a>
           <a href="en/services.html" lang="en">EN</a>
           <a href="ht/services.html" lang="ht">HT</a>
-      </div>
-        
-        <a
-          href="https://wa.me/50948382252"
-          class="nav-cta"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Contacter GOLS sur WhatsApp"
-        >
-          WhatsApp
-        </a>
+        </div>
 
-        <button
-          type="button"
-          class="theme-toggle"
-          data-theme-toggle
-          aria-label="Changer le thème"
-          title="Changer le thème"
-        >
+        <a href="https://wa.me/50948382252" class="nav-cta" target="_blank" rel="noopener noreferrer" aria-label="Contacter GOLS sur WhatsApp">WhatsApp</a>
+
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Changer le thème" title="Changer le thème">
           <span aria-hidden="true">◐</span>
         </button>
-        <!-- NOUVEAU : Bouton pour le menu mobile -->
-  <button type="button" class="mobile-menu-toggle" aria-label="Ouvrir le menu">
-    <i class="fa-solid fa-bars"></i>
-  </button>
-</div>
+
+        <button type="button" class="mobile-menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Ouvrir le menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
       </div>
     </div>
   </header>
@@ -88,7 +86,7 @@
             <h3>Cours de langues</h3>
             <p style="font-weight: 700; color: var(--color-primary); margin-bottom: 0.75rem;">Apprendre avec méthode, progresser avec confiance.</p>
             <p>
-              Cours de créole haïtien, de français et d’anglais, organisés dans un cadre structuré
+              Cours de créole haïtien, de français, d’anglais, d’espagnol et de catalan, organisés dans un cadre structuré
               pour développer la compréhension, l’expression et l’aisance communicative.
             </p>
             <a href="courses.html" class="card-link" style="margin-top: auto; padding-top: 1rem;">Voir les cours</a>
@@ -177,11 +175,14 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <h3 class="footer-title">Garden of Languages and Services</h3>
+        <h3 class="footer-title">Garden of Languages and Services LLC</h3>
         <p>Former les esprits • Relier les cultures • Servir avec excellence</p>
-        <address>
-          <i class="fa-solid fa-location-dot" style="color: var(--color-primary); margin-right: 0.5rem;"></i> #10 Ruelle Linda, Châtelain, Gonaïves, Haïti
-        </address>
+        <p class="footer-social">
+          <a href="https://www.instagram.com/garden_of_languages_s._gols/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.threads.com/@garden_of_languages_s._gols" target="_blank" rel="noopener noreferrer">Threads</a>
+          <a href="https://www.facebook.com/profile.php?id=61556886534466" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.linkedin.com/company/100537732" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
       </div>
 
       <div class="footer-sect">
@@ -189,13 +190,14 @@
         <a href="courses.html">Cours de langues</a>
         <a href="courses.html">Formations techniques</a>
         <a href="translation.html">Traduction de documents</a>
+        <a href="https://kre-a.gols1.com/" rel="noopener">KRE-A : apprendre le créole haïtien</a>
         <a href="accompagnement.html">Accompagnement linguistique</a>
       </div>
 
       <div class="footer-sect">
         <h4 class="footer-heading">Contact direct</h4>
         <a href="https://wa.me/50948382252" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-        <a href="mailto:gardenoflanguagesandservices@gmail.com"><i class="fa-regular fa-envelope"></i> Email GOLS</a>
+        <a href="mailto:contact@gols1.com"><i class="fa-regular fa-envelope"></i> Email GOLS</a>
       </div>
 
       <div class="footer-sect">
@@ -207,27 +209,10 @@
     </div>
 
     <div class="container footer-bottom">
-      <p>© 2026 Garden of Languages and Services (GOLS). Tous droits réservés.</p>
+      <p>© 2026 Garden of Languages and Services LLC (GOLS). Tous droits réservés.</p>
     </div>
   </footer>
 
-  <script>
-    (function () {
-      const root = document.documentElement;
-      const toggle = document.querySelector("[data-theme-toggle]");
-      let savedTheme = localStorage.getItem("gols-theme");
-      let theme = savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-
-      root.setAttribute("data-theme", theme);
-
-      if (toggle) {
-        toggle.addEventListener("click", function () {
-          theme = theme === "dark" ? "light" : "dark";
-          root.setAttribute("data-theme", theme);
-          localStorage.setItem("gols-theme", theme);
-        });
-      }
-    })();
-  </script>
+  <script src="main.js"></script>
 </body>
 </html>
