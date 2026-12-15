@@ -9,6 +9,14 @@
     content="Garden of Languages and Services ofri kou lang, fòmasyon teknik, sèvis tradiksyon, koreksyon ak konsiltasyon lengwistik nan Gonayiv, Ayiti."
   >
   <meta name="theme-color" content="#01696f">
+  <link rel="canonical" href="https://gols1.com/ht/">
+  <link rel="alternate" hreflang="fr" href="https://gols1.com/">
+  <link rel="alternate" hreflang="en" href="https://gols1.com/en/">
+  <link rel="alternate" hreflang="ht" href="https://gols1.com/ht/">
+  <link rel="alternate" hreflang="x-default" href="https://gols1.com/">
+  <meta property="og:site_name" content="Garden of Languages and Services">
+  <meta property="og:url" content="https://gols1.com/ht/">
+  <script>try{var t=localStorage.getItem("gols-theme");document.documentElement.setAttribute("data-theme",t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
 
   <meta property="og:title" content="GOLS | Garden of Languages and Services">
   <meta
@@ -16,14 +24,8 @@
     content="Kou lang, fòmasyon teknik, tradiksyon dokiman ak sèvis lengwistik nan Gonayiv, Ayiti."
   >
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="ht_HT">
-  <meta property="og:image" content="../logo.jpg">
+  <meta property="og:image" content="https://gols1.com/logo.jpg">
 
-  <!-- Replace with your real domain when ready -->
-  <link rel="alternate" hreflang="fr" href="https://yourdomain.com/index.html">
-  <link rel="alternate" hreflang="en" href="https://yourdomain.com/en/index.html">
-  <link rel="alternate" hreflang="ht" href="https://yourdomain.com/ht/index.html">
-  <link rel="alternate" hreflang="x-default" href="https://yourdomain.com/index.html">
 
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&f[]=boska@400,700,900&display=swap" rel="stylesheet">
@@ -516,25 +518,77 @@
       font-size: 0.85rem;
       color: var(--text-muted);
     }
+    .mobile-menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 2.4rem;
+      height: 2.4rem;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    @media (max-width: 767px) {
+      .nav-cta { display: none; }
+    }
+
+    @media (max-width: 767px) {
+      .mobile-menu-toggle { display: inline-flex; }
+      .nav-links.is-open {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 1.5rem 2rem;
+        background-color: var(--bg-surface);
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+      }
+    }
   </style>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
+    "@id": "https://gols1.com/#organization",
     "name": "Garden of Languages and Services",
+    "legalName": "Garden of Languages and Services LLC",
     "alternateName": "GOLS",
-    "description": "Kou lang, fòmasyon teknik, tradiksyon, koreksyon ak konsiltasyon lengwistik nan Gonayiv, Ayiti.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "#10 Ruelle Linda, Châtelain",
-      "addressLocality": "Gonaïves",
-      "addressCountry": "HT",
-      "postalCode": "HT4110"
+    "url": "https://gols1.com/",
+    "logo": "https://gols1.com/logo.jpg",
+    "image": "https://gols1.com/logo.jpg",
+    "description": "Tradiksyon dokiman, kou lang ak akonpayman lengwistik an fransè, anglè ak kreyòl ayisyen.",
+    "email": "contact@gols1.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Eden Février",
+      "jobTitle": "Founder and CEO"
     },
-    "telephone": "+50948382252",
-    "email": "gardenoflanguagesandservices@gmail.com",
-    "url": "index.html"
+    "sameAs": [
+      "https://www.instagram.com/garden_of_languages_s._gols/",
+      "https://www.threads.com/@garden_of_languages_s._gols",
+      "https://www.facebook.com/profile.php?id=61556886534466",
+      "https://www.linkedin.com/company/100537732"
+    ],
+    "knowsLanguage": ["ht", "fr", "en", "es", "ca"],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "email": "contact@gols1.com",
+      "availableLanguage": ["fr", "en", "ht"]
+    },
+    "brand": {
+      "@type": "Brand",
+      "name": "KRE-A",
+      "url": "https://kre-a.gols1.com/"
+    }
   }
   </script>
 </head>
@@ -545,16 +599,16 @@
   <header class="site-header">
     <div class="container nav-container">
       <a href="index.html" class="logo" aria-label="Akèy Garden of Languages and Services">
-        <img src="../logo.jpg" alt="Logo Garden of Languages and Services" class="logo-img">
+        <img src="../logo.jpg" alt="Logo Garden of Languages and Services" class="logo-img" width="42" height="42">
         <span class="logo-text">GOLS</span>
       </a>
 
-      <nav class="nav-links" aria-label="Navigasyon prensipal">
-        <a href="index.html" class="active" aria-current="page">Akèy</a>
-        <a href="about.html">Apwopo</a>
+      <nav class="nav-links" id="site-nav" aria-label="Navigasyon prensipal">
         <a href="services.html">Sèvis</a>
-        <a href="accompagnement.html">Akonpayman lengwistik</a>
         <a href="translation.html">Tradiksyon</a>
+        <a href="courses.html">Kou</a>
+        <a href="about.html">Apwopo</a>
+        <a href="contact.html">Kontak</a>
       </nav>
 
       <div class="nav-actions">
@@ -564,24 +618,14 @@
           <a href="index.html" lang="ht" aria-current="page">HT</a>
         </div>
 
-        <a
-          href="https://wa.me/50948382252"
-          class="nav-cta"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Kontakte GOLS sou WhatsApp"
-        >
-          WhatsApp
-        </a>
+        <a href="https://wa.me/50948382252" class="nav-cta" target="_blank" rel="noopener noreferrer" aria-label="Kontakte GOLS sou WhatsApp">WhatsApp</a>
 
-        <button
-          type="button"
-          class="theme-toggle"
-          data-theme-toggle
-          aria-label="Chanje tèm"
-          title="Chanje tèm"
-        >
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Chanje tèm" title="Chanje tèm">
           <span aria-hidden="true">◐</span>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Louvri meni">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
       </div>
     </div>
@@ -638,7 +682,7 @@
             <p class="card-kicker">Kou</p>
             <h3>Kou lang</h3>
             <p>
-              Fòmasyon an kreyòl ayisyen, fransè ak anglè, ak yon akonpayman estriktire
+              Fòmasyon an kreyòl ayisyen, fransè, anglè, panyòl ak katalan, ak yon akonpayman estriktire
               ki adapte ak nivo ou.
             </p>
             <a href="courses.html" class="card-link">Dekouvri kou yo</a>
@@ -667,52 +711,6 @@
       </div>
     </section>
 
-    <section class="section upcoming-sessions" style="background-color: var(--bg-surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-      <div class="container">
-        <div style="text-align: center; max-width: 800px; margin: 0 auto 4rem;">
-          <span class="section-label" style="background-color: var(--primary-alpha); padding: 0.4rem 1rem; border-radius: 999px;">
-            Enskripsyon ouvè
-          </span>
-          <h2 class="section-title" style="margin-top: 1.5rem;">Nouvo sesyon kou lang</h2>
-          <p style="font-size: 1.1rem; color: var(--text-secondary);">
-            Enskripsyon yo ouvè pou kou anglè, fransè ak kreyòl ayisyen.
-          </p>
-        </div>
-
-        <div class="grid" style="grid-template-columns: minmax(320px, 760px); justify-content: center;">
-          <article class="card" style="display: flex; flex-direction: column; justify-content: space-between; border-top: 4px solid var(--primary);">
-            <div>
-              <p class="card-kicker">Kou lang</p>
-              <h3>Anglè, fransè ak kreyòl ayisyen</h3>
-              <p style="margin-bottom: 1.5rem;">
-                Kou estriktire pou devlope kapasite ou nan pale ak ekri nan yon kad serye epi aksesib.
-              </p>
-
-              <ul class="hero-points" role="list" style="display: grid; gap: 0.75rem; border: none; padding: 0; margin-bottom: 2.5rem; width: 100%;">
-                <li style="border: none; background: none; padding: 0; font-size: 0.95rem; color: var(--text-primary);">
-                  <strong>Fòma :</strong> Ibrid, an prezans nan lokal GOLS la ak sou entènèt sou Google Meet
-                </li>
-                <li style="border: none; background: none; padding: 0; font-size: 0.95rem; color: var(--text-primary);">
-                  <strong>Dat kòmansman :</strong> Lendi 24 out 2026
-                </li>
-                <li style="border: none; background: none; padding: 0; font-size: 0.95rem; color: var(--text-primary);">
-                  <strong>Orè :</strong> Gwoup aswè (5è pou 7è) ak gwoup wikenn
-                </li>
-              </ul>
-            </div>
-
-            <div style="display: grid; gap: 1rem; border-top: 1px solid var(--border); padding-top: 1.5rem;">
-              <a href="https://wa.me/50948382252?text=Bonjou%20GOLS,%20mwen%20ta%20renmen%20enskri%20nan%20nouvo%20sesyon%20kou%20lang%20yo." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%; border: none;">
-                Kontakte nou sou WhatsApp
-              </a>
-              <a href="contact.html?choix=langues" style="text-align: center; font-size: 0.85rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.5px; text-decoration: underline; text-underline-offset: 5px;">
-                Oswa ranpli fòmilè anliy la pou enskri
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
     <section class="cta-banner section">
       <div class="container cta-banner-inner">
@@ -735,11 +733,14 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <section>
-        <h2 class="footer-title">Garden of Languages and Services</h2>
+        <h2 class="footer-title">Garden of Languages and Services LLC</h2>
         <p>Fòme lespri • Konekte kilti • Sèvi avèk ekselans</p>
-        <address>
-          #10 Ruelle Linda, Châtelain, Gonayiv, Ayiti, HT4110
-        </address>
+        <p class="footer-social">
+          <a href="https://www.instagram.com/garden_of_languages_s._gols/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.threads.com/@garden_of_languages_s._gols" target="_blank" rel="noopener noreferrer">Threads</a>
+          <a href="https://www.facebook.com/profile.php?id=61556886534466" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.linkedin.com/company/100537732" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
       </section>
 
       <section>
@@ -747,13 +748,14 @@
         <a href="courses.html">Kou lang</a>
         <a href="services.html">Fòmasyon teknik</a>
         <a href="translation.html">Tradiksyon dokiman</a>
+        <a href="https://kre-a.gols1.com/" rel="noopener">KRE-A: aprann kreyòl ayisyen</a>
         <a href="accompagnement.html">Akonpayman lengwistik</a>
       </section>
 
       <section>
         <h2 class="footer-heading">Kontak dirèk</h2>
         <a href="https://wa.me/50948382252" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a href="mailto:gardenoflanguagesandservices@gmail.com">Imèl GOLS</a>
+        <a href="mailto:contact@gols1.com">Imèl GOLS</a>
       </section>
 
       <section>
@@ -765,25 +767,10 @@
     </div>
 
     <div class="container footer-bottom">
-      <p>© 2026 Garden of Languages and Services (GOLS). Tout dwa rezève.</p>
+      <p>© 2026 Garden of Languages and Services LLC (GOLS). Tout dwa rezève.</p>
     </div>
   </footer>
 
-  <script>
-    (function () {
-      const root = document.documentElement;
-      const toggle = document.querySelector("[data-theme-toggle]");
-      let theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-
-      root.setAttribute("data-theme", theme);
-
-      if (toggle) {
-        toggle.addEventListener("click", function () {
-          theme = theme === "dark" ? "light" : "dark";
-          root.setAttribute("data-theme", theme);
-        });
-      }
-    })();
-  </script>
+  <script src="../main.js"></script>
 </body>
 </html>
